@@ -1,0 +1,61 @@
+.image {
+  border: 2px solid black;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.5);
+  position:relative;
+  left:30%;
+}
+.div {
+  border: 2px solid red;
+  border-radius: 20px;
+  max-width: 700px;
+  min-height: 700px;
+  background-color:burlywood;
+  position:relative;
+  left:20%;
+}
+.header {
+  font-size: 50px;
+  color: rgb(75, 50, 50);
+  text-align:center;
+}
+.text {
+  padding: 20px;
+  font-size: 20px;
+  border-radius: 20px;
+  padding-top: -10px;
+  padding-bottom: -10px;
+  color: brown;
+  font-weight: bolder;
+  position:relative;
+  left:100px;
+}
+.click {
+    position:relative;
+  left:100px;
+  background-color: chocolate;
+  padding: 20px;
+  border-radius: 20px;
+  padding-right: 5px;
+  color: white;
+  font-size: 20px;
+}
+p {
+  color: firebrick;
+}
+.story {
+  color:darkred;
+  font-weight: bolder;
+}
+.year {
+  color: red;
+  font-weight: bolder;
+}
+.genre{
+    color:blueviolet;
+    font-weight:bolder;
+}
+.rating{
+    color:darkolivegreen;
+    font-weight: bolder;
+}
